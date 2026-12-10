@@ -471,3 +471,143 @@ ol.steps { list-style: none; margin: 0; padding: 0; }
   .services.three { grid-template-columns: 1fr; }
   .page-hero { padding: 2.6rem 0 2.8rem; }
 }
+
+/* ---------- Navigation: Services dropdown (desktop) and hamburger menu (mobile) ---------- */
+.nav-link { text-decoration: none; color: var(--muted); font-size: 0.95rem; font-weight: 500; }
+.nav-link:hover { color: var(--text); }
+
+.nav-drop { position: relative; display: flex; align-items: center; }
+.nav-drop-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: 0;
+  padding: 0.6rem 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.nav-drop-btn:hover, .nav-drop.is-open .nav-drop-btn { color: var(--text); }
+.caret {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.15s ease;
+}
+.nav-drop.is-open .caret, .nav-drop:hover .caret, .nav-drop:focus-within .caret { transform: translateY(1px) rotate(225deg); }
+
+.nav-drop-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -0.9rem;
+  min-width: 230px;
+  padding: 0.45rem;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  z-index: 20;
+}
+/* Bridge the small gap under the button so hover doesn't drop on the way down. */
+.nav-drop-menu::before { content: ""; position: absolute; left: 0; right: 0; top: -0.6rem; height: 0.6rem; }
+.nav-drop-menu a {
+  display: block;
+  padding: 0.65rem 0.8rem;
+  border-radius: 7px;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.nav-drop-menu a:hover, .nav-drop-menu a:focus-visible { background: var(--raise); color: var(--text); }
+.nav-drop-menu a[aria-current="page"] { color: var(--heat); }
+
+/* No-JS / before JS: open on hover or keyboard focus. */
+.nav:not(.nav-enhanced) .nav-drop:hover .nav-drop-menu,
+.nav:not(.nav-enhanced) .nav-drop:focus-within .nav-drop-menu { display: block; }
+.nav-drop.is-open .nav-drop-menu { display: block; }
+
+/* Hamburger button */
+.menu-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 1px solid rgba(244, 241, 234, 0.35);
+  border-radius: 8px;
+  cursor: pointer;
+  flex: none;
+}
+.menu-bars, .menu-bars::before, .menu-bars::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--text);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.menu-bars { position: relative; }
+.menu-bars::before, .menu-bars::after { content: ""; position: absolute; left: 0; }
+.menu-bars::before { top: -7px; }
+.menu-bars::after { top: 7px; }
+.menu-toggle[aria-expanded="true"] .menu-bars { background: transparent; }
+.menu-toggle[aria-expanded="true"] .menu-bars::before { transform: translateY(7px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .menu-bars::after { transform: translateY(-7px) rotate(-45deg); }
+
+/* Mobile menu panel */
+.site-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  padding: 0.5rem 0 0.9rem;
+  background: rgba(20, 24, 28, 0.98);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  z-index: 20;
+}
+.site-menu a {
+  display: block;
+  padding: 0.8rem 1.1rem;
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(44, 52, 60, 0.6);
+}
+.site-menu a:hover, .site-menu a:focus-visible { color: var(--heat); }
+.site-menu a[aria-current="page"] { color: var(--heat); }
+.site-menu-label {
+  margin: 0;
+  padding: 1rem 1.1rem 0.3rem;
+  color: var(--heat);
+  font-family: var(--font-display);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.site-menu .site-menu-label + a { }
+.site-menu > a:last-child { border-bottom: 0; }
+
+@media (max-width: 860px) {
+  .nav-links .nav-link, .nav-drop { display: none; }
+  .nav-links { gap: 0.6rem; }
+  .nav-links .btn { padding: 0.6rem 0.9rem; }
+  /* Shown only once nav.js runs; without JS the footer links cover navigation. */
+  .nav-enhanced .menu-toggle { display: inline-flex; }
+  .site-menu.is-open { display: block; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-bars, .menu-bars::before, .menu-bars::after, .caret { transition: none; }
+}

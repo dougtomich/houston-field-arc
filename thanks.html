@@ -13,7 +13,7 @@
 </head>
 <body>
   <header class="wrap">
-    <nav class="nav">
+    <nav class="nav" id="nav">
       <a class="brand" href="./">
         <svg viewBox="0 0 64 64" aria-hidden="true">
           <rect width="64" height="64" rx="12" fill="#14181c"/>
@@ -22,6 +22,36 @@
         </svg>
         <span class="brand-name">Houston<span>Field Arc</span></span>
       </a>
+      <div class="nav-links">
+        <a class="nav-link" href="./#work">Work</a>
+        <a class="nav-link" href="./#how">How it works</a>
+        <a class="nav-link" href="./#coverage">Coverage</a>
+        <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true"></span></button>
+          <div class="nav-drop-menu" id="services-menu">
+            <a href="heavy-equipment-welding/">Heavy equipment</a>
+            <a href="structural-steel-welding/">Structural steel</a>
+            <a href="pipe-and-process-welding/">Pipe and process</a>
+            <a href="fleet-and-commercial-welding/">Fleet and commercial</a>
+          </div>
+        </div>
+        <a class="btn" href="./#quote">Request a quote</a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu" aria-label="Menu">
+          <span class="menu-bars" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="site-menu" id="site-menu">
+        <a href="./">Home</a>
+        <a href="./#work">Work</a>
+        <a href="./#how">How it works</a>
+        <a href="./#coverage">Coverage</a>
+        <a href="./#quote">Quote</a>
+        <p class="site-menu-label">Services</p>
+        <a href="heavy-equipment-welding/">Heavy equipment</a>
+        <a href="structural-steel-welding/">Structural steel</a>
+        <a href="pipe-and-process-welding/">Pipe and process</a>
+        <a href="fleet-and-commercial-welding/">Fleet and commercial</a>
+      </div>
     </nav>
   </header>
   <main class="thanks">
@@ -32,5 +62,6 @@
       <a class="btn" href="./">Back to the site</a>
     </div>
   </main>
+  <script src="nav.js" defer></script>
 </body>
 </html>
