@@ -261,29 +261,25 @@
           <h2>Tell us what needs welding.</h2>
           <p class="section-lead">We follow up by phone and email. The more specific the job, the faster the answer.</p>
         </div>
-        <form name="quote" method="POST" action="https://formsubmit.co/doug.tomich@gmail.com" enctype="multipart/form-data">
-          <input type="hidden" name="_subject" value="Houston Field Arc quote request">
-          <input type="hidden" name="_next" value="https://houstonfieldarc.com/thanks.html">
-          <input type="hidden" name="_autoresponse" value="Thanks for reaching out to Houston Field Arc. We received your quote request and will follow up by phone or email soon. If the job is urgent, call us at (832) 390-0779.">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="source" value="houston-field-arc-structural-steel">
-          <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+        <form name="quote" data-forminit method="POST" action="https://forminit.com/f/bacdeq22xdg" enctype="multipart/form-data">
+          <input type="hidden" name="fi-text-source" value="houston-field-arc-structural-steel">
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
           <div class="two">
             <label>Name
-              <input type="text" name="name" autocomplete="name" required>
+              <input type="text" name="fi-sender-fullName" autocomplete="name" required>
             </label>
             <label>Phone
-              <input type="tel" name="phone" autocomplete="tel" required>
+              <input type="tel" name="fi-text-phone" autocomplete="tel" required>
             </label>
           </div>
           <label>Email
-            <input type="email" name="email" autocomplete="email" required>
+            <input type="email" name="fi-sender-email" autocomplete="email" required>
           </label>
           <label>Job site / area
-            <input type="text" name="location" placeholder="Baytown, Katy, North Houston…" required>
+            <input type="text" name="fi-text-job_location" placeholder="Baytown, Katy, North Houston…" required>
           </label>
           <label>Type of work
-            <select name="service">
+            <select name="fi-select-service">
               <option>Heavy equipment repair</option>
               <option selected>Structural / steel</option>
               <option>Pipe / process</option>
@@ -293,10 +289,10 @@
             </select>
           </label>
           <label>Job details
-            <textarea name="details" placeholder="What’s cracked or needs fabricating, metal if you know it, and the timeline." required></textarea>
+            <textarea name="fi-text-details" placeholder="What’s cracked or needs fabricating, metal if you know it, and the timeline." required></textarea>
           </label>
           <label>Photo of the job <span style="font-weight:400;">(optional)</span>
-            <input type="file" name="photo" accept="image/*">
+            <input type="file" name="fi-file-photo" accept="image/*">
           </label>
           <button class="btn full" type="submit">Send quote request</button>
         </form>
@@ -322,5 +318,7 @@
     <a class="btn full" href="#quote">Request a quote</a>
   </div>
   <script src="../nav.js" defer></script>
+  <script src="https://forminit.com/sdk/v1/forminit.js" defer></script>
+  <script src="../quote-form.js" defer></script>
 </body>
 </html>
