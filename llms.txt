@@ -1,0 +1,36 @@
+# Houston Field Arc
+
+> Mobile welding quotes for Greater Houston. Field work on heavy equipment, structural steel, pipe and process, and fleet or commercial metal. Stick, MIG, flux-core, and TIG requests on carbon steel, stainless, and aluminum. A listed service or city means a quote can be requested. The quote confirms whether the job is accepted. The site does not promise an arrival window, an insurance certificate, or a weld certification.
+
+Base URL: https://houstonfieldarc.com/
+
+## Start here
+- [Home](/): What the service is and how to request a quote
+- [Questions](/faq/): Direct answers on process, metals, coverage, cost, and timing
+
+## Services
+- [Heavy equipment](/heavy-equipment-welding/): Frames, booms, buckets, mounts
+- [Structural steel](/structural-steel-welding/): Beams, supports, platforms, reinforcement
+- [Pipe and process](/pipe-and-process-welding/): Field repairs and tie-ins. No code stamp claimed
+- [Fleet and commercial](/fleet-and-commercial-welding/): Trailers, hitches, gates, site steel
+
+## Areas
+- [Ship Channel](/ship-channel-mobile-welding/): Mobile welding quotes in Ship Channel
+- [Baytown](/baytown-mobile-welding/): Mobile welding quotes in Baytown
+- [Pasadena](/pasadena-mobile-welding/): Mobile welding quotes in Pasadena
+- [Deer Park](/deer-park-mobile-welding/): Mobile welding quotes in Deer Park
+- [La Porte](/la-porte-mobile-welding/): Mobile welding quotes in La Porte
+- [Channelview](/channelview-mobile-welding/): Mobile welding quotes in Channelview
+- [Texas City](/texas-city-mobile-welding/): Mobile welding quotes in Texas City
+- [North Houston](/north-houston-mobile-welding/): Mobile welding quotes in North Houston
+- [Humble](/humble-mobile-welding/): Mobile welding quotes in Humble
+- [Spring](/spring-mobile-welding/): Mobile welding quotes in Spring
+- [Cypress](/cypress-mobile-welding/): Mobile welding quotes in Cypress
+- [Katy](/katy-mobile-welding/): Mobile welding quotes in Katy
+- [Sugar Land](/sugar-land-mobile-welding/): Mobile welding quotes in Sugar Land
+- [Pearland](/pearland-mobile-welding/): Mobile welding quotes in Pearland
+
+## Contact
+- Phone: (832) 390-0779
+- Quote form: https://houstonfieldarc.com/#quote
+- Address: 6065 Hillcroft Ave Ste 610 PMB 1038, Houston, TX 77081

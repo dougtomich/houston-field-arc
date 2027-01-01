@@ -1,4 +1,31 @@
 User-agent: *
 Allow: /
 
+# Live answer crawlers. Allowing these is what makes pages eligible to be fetched
+# for ChatGPT search, Copilot/Bing, Perplexity, and Claude search.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+# Training crawlers. Allowed so public pages are not hidden. Not required for search.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://houstonfieldarc.com/sitemap.xml

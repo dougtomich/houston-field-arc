@@ -13,6 +13,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mobile Fleet and Commercial Welding in Houston | Houston Field Arc</title>
   <meta name="description" content="Mobile fleet and commercial welding across Greater Houston. On-site repairs for trailers, hitches, gates, and site metal. Request a quote.">
+  <link rel="describedby" href="https://houstonfieldarc.com/llms.txt">
   <link rel="canonical" href="https://houstonfieldarc.com/fleet-and-commercial-welding/">
   <meta property="og:title" content="Mobile Fleet and Commercial Welding in Houston | Houston Field Arc">
   <meta property="og:description" content="Trailers, hitches, gates, and site metal, welded where they sit.">
@@ -27,44 +28,189 @@
   <link rel="stylesheet" href="../styles.css">
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Mobile fleet and commercial welding",
-    "serviceType": "Mobile welding",
-    "description": "Trailers, hitches, gates, and site metal, welded where they sit.",
-    "url": "https://houstonfieldarc.com/fleet-and-commercial-welding/",
-    "provider": {
-      "@type": "Organization",
-      "name": "Houston Field Arc",
-      "url": "https://houstonfieldarc.com/"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://houstonfieldarc.com/fleet-and-commercial-welding/#service",
+      "name": "Mobile fleet and commercial welding",
+      "serviceType": "Mobile fleet welding",
+      "description": "Mobile fleet and commercial welding in Houston for trailers, hitches, gates, and the site steel that shuts a yard down. The rig comes to the yard so the trailer does not have to move. Aluminum is quoted case by case.",
+      "url": "https://houstonfieldarc.com/fleet-and-commercial-welding/",
+      "provider": {
+        "@id": "https://houstonfieldarc.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "Place",
+          "name": "Houston Ship Channel, Texas"
+        },
+        {
+          "@type": "City",
+          "name": "Baytown",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Pasadena",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Deer Park",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "La Porte",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Channelview",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Texas City",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "Place",
+          "name": "North Houston, Texas"
+        },
+        {
+          "@type": "City",
+          "name": "Humble",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Spring",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Cypress",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Katy",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Sugar Land",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        },
+        {
+          "@type": "City",
+          "name": "Pearland",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Texas"
+          }
+        }
+      ]
     },
-    "areaServed": [
-      {
-        "@type": "Place",
-        "name": "Ship Channel"
-      },
-      {
-        "@type": "Place",
-        "name": "Baytown"
-      },
-      {
-        "@type": "Place",
-        "name": "Pasadena"
-      },
-      {
-        "@type": "Place",
-        "name": "North Houston"
-      },
-      {
-        "@type": "Place",
-        "name": "Katy"
-      },
-      {
-        "@type": "Place",
-        "name": "Greater Houston"
-      }
-    ]
-  }
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://houstonfieldarc.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Fleet and commercial",
+          "item": "https://houstonfieldarc.com/fleet-and-commercial-welding/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you repair trailers on site in Houston?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Trailer frames, crossmembers, and other repairs are quoted in the yard, including trailers that are not moving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you weld hitches, gates, and dock metal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Hitches, couplers, gates, bollards, and the small steel that shuts a yard down are quoted on this page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you weld an aluminum trailer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aluminum is quoted case by case. Send the alloy if you know it, what failed, and a photo. A listing on this page is not a promise the job is accepted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I send for a trailer or gate repair quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Where it sits, what is cracked or missing, the metal, and timing. A photo of the failure is the fastest way to a number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you take urgent fleet work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mark it emergency and put the timing in the details. There is no promised arrival window. You will get a yes or a no on that job, not a clock time."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
@@ -82,7 +228,25 @@
       <div class="nav-links">
         <a class="nav-link" href="../#work">Work</a>
         <a class="nav-link" href="../#how">How it works</a>
-        <a class="nav-link" href="../#coverage">Coverage</a>
+                <div class="nav-drop">
+          <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="areas-menu">Areas <span class="caret" aria-hidden="true"></span></button>
+          <div class="nav-drop-menu tall" id="areas-menu">
+            <a href="../ship-channel-mobile-welding/">Ship Channel</a>
+            <a href="../baytown-mobile-welding/">Baytown</a>
+            <a href="../pasadena-mobile-welding/">Pasadena</a>
+            <a href="../deer-park-mobile-welding/">Deer Park</a>
+            <a href="../la-porte-mobile-welding/">La Porte</a>
+            <a href="../channelview-mobile-welding/">Channelview</a>
+            <a href="../texas-city-mobile-welding/">Texas City</a>
+            <a href="../north-houston-mobile-welding/">North Houston</a>
+            <a href="../humble-mobile-welding/">Humble</a>
+            <a href="../spring-mobile-welding/">Spring</a>
+            <a href="../cypress-mobile-welding/">Cypress</a>
+            <a href="../katy-mobile-welding/">Katy</a>
+            <a href="../sugar-land-mobile-welding/">Sugar Land</a>
+            <a href="../pearland-mobile-welding/">Pearland</a>
+          </div>
+        </div>
         <div class="nav-drop">
           <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="services-menu">Services <span class="caret" aria-hidden="true"></span></button>
           <div class="nav-drop-menu" id="services-menu">
@@ -108,6 +272,22 @@
         <a href="../structural-steel-welding/">Structural steel</a>
         <a href="../pipe-and-process-welding/">Pipe and process</a>
         <a href="../fleet-and-commercial-welding/" aria-current="page">Fleet and commercial</a>
+        <p class="site-menu-label">Areas</p>
+        <a href="../ship-channel-mobile-welding/">Ship Channel</a>
+        <a href="../baytown-mobile-welding/">Baytown</a>
+        <a href="../pasadena-mobile-welding/">Pasadena</a>
+        <a href="../deer-park-mobile-welding/">Deer Park</a>
+        <a href="../la-porte-mobile-welding/">La Porte</a>
+        <a href="../channelview-mobile-welding/">Channelview</a>
+        <a href="../texas-city-mobile-welding/">Texas City</a>
+        <a href="../north-houston-mobile-welding/">North Houston</a>
+        <a href="../humble-mobile-welding/">Humble</a>
+        <a href="../spring-mobile-welding/">Spring</a>
+        <a href="../cypress-mobile-welding/">Cypress</a>
+        <a href="../katy-mobile-welding/">Katy</a>
+        <a href="../sugar-land-mobile-welding/">Sugar Land</a>
+        <a href="../pearland-mobile-welding/">Pearland</a>
+        <a href="../faq/">Questions</a>
       </div>
     </nav>
   </header>
@@ -120,12 +300,12 @@
         </nav>
         <p class="kicker">Fleet and commercial · Mobile welding · Greater Houston</p>
         <h1>Mobile fleet and commercial welding in Houston</h1>
-        <p class="lede">Trailers, hitches, gates, and the small steel jobs that still shut a yard down when they fail. The rig comes to the yard, so the trailer doesn’t have to move.</p>
+        <p class="lede">Mobile fleet and commercial welding in Houston for trailers, hitches, gates, and the site steel that shuts a yard down. The rig comes to the yard so the trailer does not have to move. Aluminum is quoted case by case.</p>
         <div class="actions">
           <a class="btn" href="#quote">Request a quote</a>
           <a class="btn ghost" href="../#work">All services</a>
         </div>
-        <p class="hero-note">Send the location, what’s broken, and a photo if you have one. You’ll get a straight reply.</p>
+        <p class="hero-note">Send the location, what’s broken, and a photo if you have one. You’ll get a straight reply. Or call <a href="tel:+18323900779">(832) 390-0779</a>.</p>
       </div>
     </section>
 
@@ -136,10 +316,10 @@
           <h2>What this covers</h2>
           <p class="section-lead">Fleet and commercial steel, welded where it sits. Typical jobs include:</p>
           <ul class="points">
-            <li><strong>Trailers.</strong> Repairs done in the yard, including trailers that aren’t moving.</li>
-            <li><strong>Hitches.</strong> Repairs done on site.</li>
-            <li><strong>Gates.</strong> Welded at your location.</li>
-            <li><strong>Site metal.</strong> The small steel jobs around a yard or site that still shut it down when they fail.</li>
+            <li><strong>Trailer frames.</strong> Crossmembers, rails, and frame cracks, repaired in the yard.</li>
+            <li><strong>Hitches and couplers.</strong> Welded on site so the trailer does not have to be towed first.</li>
+            <li><strong>Gates and bollards.</strong> Yard gates, hinges, and posts that failed.</li>
+            <li><strong>Dock and site steel.</strong> Plates, carts, and the small steel that still stops a yard.</li>
           </ul>
           <p class="note">Got a small steel job that isn’t on this list? Send it. We’ll tell you straight if we can handle it.</p>
         </div>
@@ -195,38 +375,51 @@
       <div class="wrap">
         <p class="kicker">Coverage</p>
         <h2>Where the truck already knows the roads.</h2>
-        <p class="section-lead">Based for Greater Houston. If you’re just outside this list, say so on the form — we’ll tell you if we can roll it.</p>
+        <p class="section-lead">Greater Houston. Pick a city below, or name a nearby address on the form. You will get a straight answer on whether that job can be taken. No arrival window is promised.</p>
         <div class="areas">
-            <span>Ship Channel</span>
-            <span>Baytown</span>
-            <span>Pasadena</span>
-            <span>North Houston</span>
-            <span>Katy</span>
-            <span>Surrounding Houston</span>
-        </div>
+            <a href="../ship-channel-mobile-welding/">Ship Channel</a>
+            <a href="../baytown-mobile-welding/">Baytown</a>
+            <a href="../pasadena-mobile-welding/">Pasadena</a>
+            <a href="../deer-park-mobile-welding/">Deer Park</a>
+            <a href="../la-porte-mobile-welding/">La Porte</a>
+            <a href="../channelview-mobile-welding/">Channelview</a>
+            <a href="../texas-city-mobile-welding/">Texas City</a>
+            <a href="../north-houston-mobile-welding/">North Houston</a>
+            <a href="../humble-mobile-welding/">Humble</a>
+            <a href="../spring-mobile-welding/">Spring</a>
+            <a href="../cypress-mobile-welding/">Cypress</a>
+            <a href="../katy-mobile-welding/">Katy</a>
+            <a href="../sugar-land-mobile-welding/">Sugar Land</a>
+            <a href="../pearland-mobile-welding/">Pearland</a>
+          </div>
       </div>
     </section>
 
     <section class="alt">
       <div class="wrap" style="max-width: 800px;">
         <h2>Fleet and commercial questions</h2>
+        <p class="note"><a href="../faq/">All mobile welding questions</a></p>
         <div class="faq">
-          <details>
-            <summary>Do you repair trailers on site?</summary>
-            <p>Yes. This is mobile welding. The rig is set up where the trailer is — a yard, a job site, or a trailer that isn’t moving.</p>
-          </details>
-          <details>
-            <summary>What fleet and commercial work do you handle?</summary>
-            <p>Trailers, hitches, gates, and site metal.</p>
-          </details>
-          <details>
-            <summary>What should I send for a trailer or gate repair quote?</summary>
-            <p>Where it is, what needs welding, the metal if you know it, and how soon it has to be done. A photo of the damage saves a round of questions.</p>
-          </details>
-          <details>
-            <summary>Can you take urgent fleet work?</summary>
-            <p>Mark the job as emergency on the form and put the timing in the details. We’ll tell you straight if we can get there.</p>
-          </details>
+        <details>
+          <summary>Do you repair trailers on site in Houston?</summary>
+          <p>Yes. Trailer frames, crossmembers, and other repairs are quoted in the yard, including trailers that are not moving.</p>
+        </details>
+        <details>
+          <summary>Do you weld hitches, gates, and dock metal?</summary>
+          <p>Yes. Hitches, couplers, gates, bollards, and the small steel that shuts a yard down are quoted on this page.</p>
+        </details>
+        <details>
+          <summary>Can you weld an aluminum trailer?</summary>
+          <p>Aluminum is quoted case by case. Send the alloy if you know it, what failed, and a photo. A listing on this page is not a promise the job is accepted.</p>
+        </details>
+        <details>
+          <summary>What should I send for a trailer or gate repair quote?</summary>
+          <p>Where it sits, what is cracked or missing, the metal, and timing. A photo of the failure is the fastest way to a number.</p>
+        </details>
+        <details>
+          <summary>Can you take urgent fleet work?</summary>
+          <p>Mark it emergency and put the timing in the details. There is no promised arrival window. You will get a yes or a no on that job, not a clock time.</p>
+        </details>
         </div>
       </div>
     </section>
@@ -309,6 +502,23 @@
         <a href="../structural-steel-welding/">Structural steel</a>
         <a href="../pipe-and-process-welding/">Pipe and process</a>
         <a href="../fleet-and-commercial-welding/" aria-current="page">Fleet and commercial</a>
+      </nav>
+      <nav class="footer-links" aria-label="Areas">
+        <a href="../ship-channel-mobile-welding/">Ship Channel</a>
+        <a href="../baytown-mobile-welding/">Baytown</a>
+        <a href="../pasadena-mobile-welding/">Pasadena</a>
+        <a href="../deer-park-mobile-welding/">Deer Park</a>
+        <a href="../la-porte-mobile-welding/">La Porte</a>
+        <a href="../channelview-mobile-welding/">Channelview</a>
+        <a href="../texas-city-mobile-welding/">Texas City</a>
+        <a href="../north-houston-mobile-welding/">North Houston</a>
+        <a href="../humble-mobile-welding/">Humble</a>
+        <a href="../spring-mobile-welding/">Spring</a>
+        <a href="../cypress-mobile-welding/">Cypress</a>
+        <a href="../katy-mobile-welding/">Katy</a>
+        <a href="../sugar-land-mobile-welding/">Sugar Land</a>
+        <a href="../pearland-mobile-welding/">Pearland</a>
+        <a href="../faq/">Questions</a>
       </nav>
       <div><a href="https://houstonfieldarc.com/">houstonfieldarc.com</a></div>
     </div>

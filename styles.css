@@ -270,14 +270,17 @@ h2 {
   gap: 0.55rem;
   margin-top: 0.4rem;
 }
-.areas span {
+.areas span,
+.areas a {
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 0.45rem 0.85rem;
   color: var(--text);
   background: var(--raise);
   font-size: 0.95rem;
+  text-decoration: none;
 }
+.areas a:hover { border-color: var(--heat); color: var(--heat); }
 
 .faq { display: grid; gap: 0.6rem; }
 details {
@@ -527,6 +530,13 @@ ol.steps { list-style: none; margin: 0; padding: 0; }
 }
 .nav-drop-menu a:hover, .nav-drop-menu a:focus-visible { background: var(--raise); color: var(--text); }
 .nav-drop-menu a[aria-current="page"] { color: var(--heat); }
+
+.nav-drop-menu.tall {
+  left: auto;
+  right: 0;
+  max-height: min(70vh, 26rem);
+  overflow-y: auto;
+}
 
 /* No-JS / before JS: open on hover or keyboard focus. */
 .nav:not(.nav-enhanced) .nav-drop:hover .nav-drop-menu,
