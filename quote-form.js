@@ -17,7 +17,7 @@
     const field = error?.fieldName ?? /['"]([^'"]+)['"]/.exec(error?.message ?? "")?.[1];
     if (field && Object.prototype.hasOwnProperty.call(FIELD_ERRORS, field)) return FIELD_ERRORS[field];
     if (error?.error === "TOO_MANY_REQUESTS") return "Please wait a few seconds and try again.";
-    return "Something went wrong. Please try again or call us at (832) 390-0779.";
+    return "Something went wrong. Please try again or call us at (281) 940-6521.";
   }
 
   for (const form of document.querySelectorAll('form[name="quote"][data-forminit]')) {
@@ -69,7 +69,7 @@
         redirected = true;
       } catch (err) {
         console.error("Forminit:", err);
-        showStatus("Something went wrong. Please try again or call us at (832) 390-0779.");
+        showStatus("Something went wrong. Please try again or call us at (281) 940-6521.");
       } finally {
         if (!redirected) {
           sending = false;

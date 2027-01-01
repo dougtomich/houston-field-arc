@@ -7,6 +7,7 @@ Base URL: https://houstonfieldarc.com/
 ## Start here
 - [Home](/): What the service is and how to request a quote
 - [Questions](/faq/): Direct answers on process, metals, coverage, cost, and timing
+- [Cost](/mobile-welding-cost-houston/): How Houston mobile welding is priced. Published ranges are not this company's rate
 
 ## Services
 - [Heavy equipment](/heavy-equipment-welding/): Frames, booms, buckets, mounts
@@ -31,6 +32,6 @@ Base URL: https://houstonfieldarc.com/
 - [Pearland](/pearland-mobile-welding/): Mobile welding quotes in Pearland
 
 ## Contact
-- Phone: (832) 390-0779
+- Phone: (281) 940-6521
 - Quote form: https://houstonfieldarc.com/#quote
 - Address: 6065 Hillcroft Ave Ste 610 PMB 1038, Houston, TX 77081
